@@ -1,0 +1,14 @@
+/Users/akshatpatel/Desktop/web3/rust/p2/target/debug/deps/serde-119af418955dbed6.d: /Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/akshatpatel/Desktop/web3/rust/p2/target/debug/build/serde-8004c81b396fa68e/out/private.rs
+
+/Users/akshatpatel/Desktop/web3/rust/p2/target/debug/deps/libserde-119af418955dbed6.rlib: /Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/akshatpatel/Desktop/web3/rust/p2/target/debug/build/serde-8004c81b396fa68e/out/private.rs
+
+/Users/akshatpatel/Desktop/web3/rust/p2/target/debug/deps/libserde-119af418955dbed6.rmeta: /Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs /Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs /Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs /Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs /Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs /Users/akshatpatel/Desktop/web3/rust/p2/target/debug/build/serde-8004c81b396fa68e/out/private.rs
+
+/Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs:
+/Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/integer128.rs:
+/Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/mod.rs:
+/Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/de.rs:
+/Users/akshatpatel/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/private/ser.rs:
+/Users/akshatpatel/Desktop/web3/rust/p2/target/debug/build/serde-8004c81b396fa68e/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/akshatpatel/Desktop/web3/rust/p2/target/debug/build/serde-8004c81b396fa68e/out
